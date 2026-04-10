@@ -1,3 +1,13 @@
 <resources>
-    <string name="app_name">FirebaseTest</string>
+    <string name="app_name">CineBook</string>
+    <string name="login_title">Chào mừng trở lại</string>
+    <string name="login_subtitle">Đăng nhập để đặt vé xem phim</string>
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="btn_login">Đăng nhập</string>
+    <string name="btn_register">Tạo tài khoản mới</string>
+    <string name="movies_title">Đang chiếu</string>
+    <string name="my_tickets">Vé của tôi</string>
+    <string name="book_ticket">Đặt vé</string>
+    <string name="no_tickets">Bạn chưa đặt vé nào</string>
 </resources>

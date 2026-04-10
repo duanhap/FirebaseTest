@@ -8,10 +8,10 @@
             <InsightsFilterSettings>
               <option name="connection">
                 <ConnectionSetting>
-                  <option name="appId" value="PLACEHOLDER" />
-                  <option name="mobileSdkAppId" value="" />
-                  <option name="projectId" value="" />
-                  <option name="projectNumber" value="" />
+                  <option name="appId" value="com.example.firebasetest" />
+                  <option name="mobileSdkAppId" value="1:550873013080:android:40eacf100178ab0789a32d" />
+                  <option name="projectId" value="movieticketapp-4884b" />
+                  <option name="projectNumber" value="550873013080" />
                 </ConnectionSetting>
               </option>
               <option name="signal" value="SIGNAL_UNSPECIFIED" />
